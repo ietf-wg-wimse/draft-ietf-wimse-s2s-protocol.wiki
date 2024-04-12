@@ -1,1 +1,11 @@
-TODO
+* DPoP ([RFC 9449](https://www.rfc-editor.org/rfc/rfc9449.html)) - sender-constraining OAuth 2.0 tokens via a proof-of-possession mechanism on the application level.
+
+* Token Binding ([RFC 8471](https://datatracker.ietf.org/doc/html/rfc8471)) - applications are enabled to cryptographically bind security tokens to the TLS layer. This work was discontinued and a TLS 1.3 version was never published.
+
+* HTTP Message Signatures ([RFC 9421](https://www.rfc-editor.org/rfc/rfc9421.html)) - creating, encoding, and verifying digital signatures or message authentication codes over components of an HTTP message. Includes partial or complete messages, requests and responses, and signaling that a signed message is requested.
+
+* SPIFFE
+
+* Macaroons
+
+* Biscuits
