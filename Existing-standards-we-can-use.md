@@ -9,3 +9,5 @@
 * Macaroons
 
 * Biscuits
+
+* OpenPubKey, https://github.com/openpubkey/openpubkey
