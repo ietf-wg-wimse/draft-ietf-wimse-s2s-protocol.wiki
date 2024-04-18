@@ -13,3 +13,5 @@
 * Biscuits
 
 * OpenPubKey, https://github.com/openpubkey/openpubkey
+
+* Transaction Tokens ([draft-ietf-oauth-transaction-tokens](https://datatracker.ietf.org/doc/draft-ietf-oauth-transaction-tokens/)) - work in progress that aspires to enable workloads in a trusted domain to ensure that user identity and authorization context of an external programmatic request, such as an API invocation, are preserved and available to all workloads that are invoked as part of processing such a request. 
