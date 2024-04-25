@@ -1,4 +1,4 @@
-* Proof-of-Possession Key Semantics for JJWT ([RFC 7800](https://datatracker.ietf.org/doc/html/rfc7800)) - defines the "cnf" Confirmation Claim, which identifies a particular key that the JWT presenter needs to confirm it possesses when using the token
+* Proof-of-Possession Key Semantics for JWT ([RFC 7800](https://datatracker.ietf.org/doc/html/rfc7800)) - defines the "cnf" Confirmation Claim, which identifies a particular key that the JWT presenter needs to confirm it possesses when using the token
 
 * DPoP ([RFC 9449](https://www.rfc-editor.org/rfc/rfc9449.html)) - sender-constraining OAuth 2.0 tokens via a proof-of-possession mechanism on the application level.
 
