@@ -1,5 +1,7 @@
 This page describes some of the security properties that the solution could try to meet.  It may not be necessary to meet all the properties, but we should be explicit about the ones that are important.  
 
+(This is just an outline, more description is needed for each item)
+
 * Secure communication 
 
 * "server" authentication
@@ -16,7 +18,7 @@ This page describes some of the security properties that the solution could try 
 
 * Protection from token cut and paste
 
-* Mitigation of token leakage
+* Mitigation of token leakage\disclosure
 
 * Key management
 
