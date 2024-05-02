@@ -15,3 +15,11 @@
 * OpenPubKey, https://github.com/openpubkey/openpubkey
 
 * Transaction Tokens ([draft-ietf-oauth-transaction-tokens](https://datatracker.ietf.org/doc/draft-ietf-oauth-transaction-tokens/)) - work in progress that aspires to enable workloads in a trusted domain to ensure that user identity and authorization context of an external programmatic request, such as an API invocation, are preserved and available to all workloads that are invoked as part of processing such a request. 
+
+* TLS
+
+* [RFC8705](https://www.rfc-editor.org/rfc/rfc8705) OAuth 2.0 Mutual-TLS Client Authentication and Certificate-Bound Access Tokens
+
+* Simple public-key infrastructure (Ancient) - [RFC2692](https://datatracker.ietf.org/doc/html/rfc2692), [RFC2693](https://datatracker.ietf.org/doc/html/rfc2693), https://theworld.com/~cme/html/spki.html
+
+* 
