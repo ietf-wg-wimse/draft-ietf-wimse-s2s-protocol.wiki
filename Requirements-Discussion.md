@@ -16,9 +16,10 @@
 
 3. Verification of workload identity
 - Accepting/verification credential require some proof of possession
-- Resilience to replay
-- Resilience to theft
+- Resilience to replay of verification(?) - replay of an observed exchange by an attacker to gain advantage
+- Resilience to loss of key
 
-3. Credential Bootstrapping 
+
+4. Credential Bootstrapping 
 - Protocol for getting binding credential is out of scope (this is handled by something like SPIFFE)
 - 
